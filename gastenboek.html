@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gastenboek — Welkom bij Huub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Header & Navigatie ──────────────────────────── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">🏡 Welkom bij Huub</a>
+      <nav>
+        <ul class="site-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="over.html">Over</a></li>
+          <li><a href="gastenboek.html" class="active">Gastenboek</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="section-title">Gastenboek</h1>
+
+      <div class="guestbook-layout">
+
+        <!-- ── Formulier ─────────────────────────────── -->
+        <div class="gb-form-card">
+          <h2>Laat een berichtje achter!</h2>
+
+          <form id="gb-form" novalidate>
+
+            <div class="form-group">
+              <label for="gb-name">Jouw naam</label>
+              <input
+                type="text"
+                id="gb-name"
+                name="name"
+                placeholder="Bijv. Tante Riet"
+                autocomplete="off"
+              >
+              <p id="name-error" class="form-error">
+                Vul even je naam in, graag! 😊
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label for="gb-text">Jouw berichtje</label>
+              <textarea
+                id="gb-text"
+                name="text"
+                placeholder="Schrijf hier je berichtje…"
+              ></textarea>
+              <p id="text-error" class="form-error">
+                Vergeet je berichtje niet! 📝
+              </p>
+            </div>
+
+            <button type="submit" class="btn-submit">
+              Verstuur Berichtje 💌
+            </button>
+
+          </form>
+          <!-- Bevestiging verschijnt hier via JS -->
+        </div>
+
+        <!-- ── Berichten-weergave ─────────────────────── -->
+        <div class="gb-messages">
+          <h2>Berichten</h2>
+
+          <!-- Kaartjes worden gevuld door app.js (renderMessages) -->
+          <div id="messages-list">
+            <p class="empty-state">Berichten worden geladen…</p>
+          </div>
+        </div>
+
+      </div>
+      <!-- /guestbook-layout -->
+
+    </section>
+  </main>
+
+  <!-- ── Footer ───────────────────────────────────────── -->
+  <footer class="site-footer">
+    <p>Gemaakt met ❤️ voor de familie &mdash; <a href="over.html">Over Huub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

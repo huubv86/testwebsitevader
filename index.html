@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welkom bij Huub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Header & Navigatie ──────────────────────────── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">🏡 Welkom bij Huub</a>
+      <nav>
+        <ul class="site-nav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="over.html">Over</a></li>
+          <li><a href="gastenboek.html">Gastenboek</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── Hero ────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Welkom op mijn pagina!</h1>
+        <p>
+          Fijn dat je er bent. Dit is een plek voor de familie —
+          lees iets over mij of laat een berichtje achter in het gastenboek.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Laatste gastenboekberichten ─────────────────── -->
+    <section class="section guestbook-preview">
+      <h2 class="section-title">Laatste berichtjes</h2>
+
+      <!-- Kaartjes worden gevuld door app.js (renderPreview) -->
+      <div id="preview-list" class="cards-grid">
+        <p class="empty-state">Berichten worden geladen…</p>
+      </div>
+
+      <p style="margin-top:1.5rem;">
+        <a href="gastenboek.html" style="
+          display:inline-block;
+          background:var(--primary);
+          color:#fff;
+          padding:0.55rem 1.2rem;
+          border-radius:8px;
+          font-weight:600;
+          font-size:0.95rem;
+        ">Naar het gastenboek →</a>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ───────────────────────────────────────── -->
+  <footer class="site-footer">
+    <p>Gemaakt met ❤️ voor de familie &mdash; <a href="over.html">Over Huub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
